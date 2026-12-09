@@ -1,3 +1,6 @@
+> [!NOTE]
+> **Legacy source repository.** The maintained report now lives in the consolidated [LetsDefend portfolio — Introduction to Bash Scripting](https://github.com/sudoroot-ux/LetsDefend/tree/main/labs/automation-and-scripting/introduction-to-bash-scripting). Original files and Git history are retained here for provenance.
+
 # Introduction to Bash Scripting
 
 > **Portfolio consolidation:** The maintained technical analysis is now available in the [Blue Team Portfolio](https://github.com/sudoroot-ux/blue-team-portfolio/tree/main/learning-notes/bash-fundamentals). This repository preserves the original illustrated report and its history.
